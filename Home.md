@@ -1,0 +1,1 @@
+This is a simple game where the user can guess a word one letter at a time.
